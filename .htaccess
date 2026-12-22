@@ -1,0 +1,10 @@
+# Paylaşımlı hosting: dosyalar public_html içine doğrudan yüklendiyse tüm istekleri public/ klasörüne yönlendirir.
+# Alan adınızın kök dizinini public/ klasörüne ayarlayabiliyorsanız bu dosyaya gerek yoktur.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+<FilesMatch "^\.env|composer\.(json|lock)|artisan$">
+    Require all denied
+</FilesMatch>

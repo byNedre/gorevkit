@@ -1,0 +1,1 @@
+@if (setting('logo_path'))<img src="{{ asset(setting('logo_path')) }}" alt="{{ setting('site_name') }}" class="site-logo">@else<i class="bi bi-lightning-charge-fill"></i> {{ setting('site_name') }}@endif

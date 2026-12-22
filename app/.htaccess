@@ -1,0 +1,7 @@
+# GörevKit: bu klasöre tarayıcıdan erişilmez (mod_rewrite kapalı olsa bile).
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Deny from all
+</IfModule>
